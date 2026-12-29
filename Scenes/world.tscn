@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cg1yfexlyjsy2"]
+
+[ext_resource type="PackedScene" uid="uid://ch1tspul18n1y" path="res://Scenes/player.tscn" id="1_a02cp"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_o4x5r"]
+
+[node name="World" type="Node3D" unique_id=1152160423]
+
+[node name="Floor" type="CSGMesh3D" parent="." unique_id=1192348939]
+transform = Transform3D(3.2803285, 0, 0, 0, 2.9328423e-05, 0, 0, 0, 3.2803285, 0, 0, 0)
+mesh = SubResource("BoxMesh_o4x5r")
+
+[node name="Player" parent="." unique_id=1795659082 instance=ExtResource("1_a02cp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.122737706, 0)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=227097486]
+transform = Transform3D(1, 0, 0, 0, 0.8336313, 0.55232143, 0, -0.55232143, 0.8336313, 0, 0.5317708, 0.46569824)
