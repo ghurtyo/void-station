@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cgxoifbcuta8c" path="res://Scripts/player.gd" id="1_cvnsp"]
 [ext_resource type="Texture2D" uid="uid://cgq3v8byxhhuv" path="res://Assets/temp_assets/sprites/knight.png" id="2_cvnsp"]
+[ext_resource type="Shader" uid="uid://dolke2r653wnm" path="res://Shaders/retro_overlay.gdshader" id="3_6t5aa"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_cvnsp"]
 atlas = ExtResource("2_cvnsp")
@@ -74,6 +75,18 @@ animations = [{
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_7w5kx"]
 
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_6t5aa"]
+render_priority = 0
+shader = ExtResource("3_6t5aa")
+shader_parameter/pixel_size = 7.0
+shader_parameter/levels = 38.0
+shader_parameter/gamma = Vector2(0.73, 3)
+
+[sub_resource type="QuadMesh" id="QuadMesh_vgqql"]
+material = SubResource("ShaderMaterial_6t5aa")
+flip_faces = true
+size = Vector2(2, 2)
+
 [node name="Player" type="CharacterBody3D" unique_id=1795659082]
 script = ExtResource("1_cvnsp")
 
@@ -90,4 +103,9 @@ transform = Transform3D(0.1086331, 0, 0, 0, 0.1086331, 0, 0, 0, 0.1086331, 0.014
 shape = SubResource("CapsuleShape3D_7w5kx")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1776134231]
-transform = Transform3D(1, 0, 0, 0, 0.9311893, 0.36453608, 0, -0.36453608, 0.9311893, 0, 0.3280838, 0.39986378)
+transform = Transform3D(1, 0, 0, 0, 0.9311893, 0.36453608, 0, -0.36453608, 0.9311893, 0, 0.3280838, 0.7422175)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Camera3D" unique_id=1368357716]
+transform = Transform3D(1, 0, 0, 0, 0.7414305, -0.6710291, 0, 0.6710291, 0.7414305, 0, 0.4793814, -1.2245555)
+extra_cull_margin = 16384.0
+mesh = SubResource("QuadMesh_vgqql")

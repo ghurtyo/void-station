@@ -1,6 +1,5 @@
 [gd_scene format=3 uid="uid://y1ndbn4bksg3"]
 
-[ext_resource type="PackedScene" uid="uid://ch1tspul18n1y" path="res://Scenes/player.tscn" id="1_etnsm"]
 [ext_resource type="Texture2D" uid="uid://chi4ywcu4yw0p" path="res://Assets/Textures/Metal032_1K-PNG/Metal032_1K-PNG_Metalness.png" id="2_iethj"]
 [ext_resource type="Texture2D" uid="uid://cqsfsaqsi25sv" path="res://Assets/Textures/Metal032_1K-PNG/Metal032_1K-PNG_NormalGL.png" id="3_lbqum"]
 [ext_resource type="Texture2D" uid="uid://c6uxc74bmlubx" path="res://Assets/Textures/Metal032_1K-PNG/Metal032_1K-PNG_Roughness.png" id="4_6w35r"]
@@ -51,7 +50,7 @@ metallic = 1.0
 metallic_texture = ExtResource("6_lbqum")
 roughness_texture = ExtResource("8_706y1")
 normal_enabled = true
-normal_scale = 3.15
+normal_scale = 5.0
 normal_texture = ExtResource("7_6w35r")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_etnsm"]
@@ -88,15 +87,8 @@ shading_mode = 0
 
 [node name="TrainInterior" type="Node3D" unique_id=1404167315]
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=425561647]
-transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
-shadow_enabled = true
-
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=301042066]
 environment = SubResource("Environment_re8gs")
-
-[node name="Player" parent="." unique_id=1795659082 instance=ExtResource("1_etnsm")]
-transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, -0.028268129, -0.9322959)
 
 [node name="TrainCar1" type="CSGCombiner3D" parent="." unique_id=1326985816]
 use_collision = true
@@ -141,8 +133,10 @@ transform = Transform3D(0.3335608, 0, 0, 0, 0.526545, 0, 0, 0, 3.7256722, -0.055
 operation = 2
 size = Vector3(0.21984863, 0.37280273, 0.018554688)
 
-[node name="FrontDoorGlass" type="CSGBox3D" parent="TrainCar1/Car" unique_id=1220806229]
-transform = Transform3D(0.3335608, 0, 0, 0, 0.526545, 0, 0, 0, 3.7256722, -0.055580106, 0.047454536, -1.4004352)
+[node name="BackBufferCopy" type="BackBufferCopy" parent="TrainCar1/Car" unique_id=966751361]
+
+[node name="FrontDoorGlass" type="CSGBox3D" parent="TrainCar1/Car/BackBufferCopy" unique_id=1220806229]
+transform = Transform3D(0.3416703, 0, 0, 0, 0.39162973, 0, 0, 0, 3.8162503, -0.057273272, 0.29642433, -1.437267)
 size = Vector3(0.21984863, 0.37280273, 0.001)
 material = SubResource("StandardMaterial3D_etnsm")
 
@@ -151,8 +145,10 @@ transform = Transform3D(0.3335608, 0, 0, 0, 0.526545, 0, 0, 0, 3.7256722, 0.0511
 operation = 2
 size = Vector3(0.21984863, 0.37280273, 0.018554688)
 
-[node name="FrontDoorGlass2" type="CSGBox3D" parent="TrainCar1/Car" unique_id=1154927449]
-transform = Transform3D(0.3335608, 0, 0, 0, 0.526545, 0, 0, 0, 3.7256722, 0.0511797, 0.047454536, -1.4004352)
+[node name="BackBufferCopy2" type="BackBufferCopy" parent="TrainCar1/Car" unique_id=754730479]
+
+[node name="FrontDoorGlass2" type="CSGBox3D" parent="TrainCar1/Car/BackBufferCopy2" unique_id=1154927449]
+transform = Transform3D(0.3416703, 0, 0, 0, 0.39162973, 0, 0, 0, 3.8162503, 0.05208207, 0.29642433, -1.437267)
 size = Vector3(0.21984863, 0.37280273, 0.001)
 material = SubResource("StandardMaterial3D_etnsm")
 
@@ -278,4 +274,5 @@ material = SubResource("StandardMaterial3D_ylkr0")
 
 [node name="DirectionalLight3D2" type="DirectionalLight3D" parent="." unique_id=369843578]
 transform = Transform3D(-0.9533198, 0.30158937, 0.015006688, -0.0039152508, -0.06203861, 0.99806607, 0.3019371, 0.9514174, 0.06032342, 0, 0.5418869, 0)
+visible = false
 light_energy = 5.148

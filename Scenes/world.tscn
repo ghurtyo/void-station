@@ -2,6 +2,8 @@
 
 [ext_resource type="PackedScene" uid="uid://ch1tspul18n1y" path="res://Scenes/player.tscn" id="1_a02cp"]
 [ext_resource type="Texture2D" uid="uid://cwarlfmk442c5" path="res://Assets/temp_assets/sprites/platforms.png" id="2_go701"]
+[ext_resource type="PackedScene" uid="uid://y1ndbn4bksg3" path="res://train_interior.tscn" id="3_5a7ea"]
+[ext_resource type="Shader" uid="uid://bqe4o3iqjeom6" path="res://Shaders/ps1_post_process.gdshader" id="4_8j60k"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_a02cp"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -14,21 +16,13 @@ sky_material = SubResource("ProceduralSkyMaterial_a02cp")
 background_mode = 2
 sky = SubResource("Sky_go701")
 
-[sub_resource type="BoxMesh" id="BoxMesh_o4x5r"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_8j60k"]
+shader = ExtResource("4_8j60k")
 
 [node name="World" type="Node3D" unique_id=1152160423]
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1143826742]
-transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
-shadow_enabled = true
-
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1671782610]
 environment = SubResource("Environment_5a7ea")
-
-[node name="Floor" type="CSGMesh3D" parent="." unique_id=1192348939]
-transform = Transform3D(3.2803285, 0, 0, 0, 2.9328423e-05, 0, 0, 0, 3.2803285, 0, 0, 0)
-use_collision = true
-mesh = SubResource("BoxMesh_o4x5r")
 
 [node name="Player" parent="." unique_id=1795659082 instance=ExtResource("1_a02cp")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.00730896, 0)
@@ -41,3 +35,15 @@ texture_filter = 0
 texture = ExtResource("2_go701")
 region_enabled = true
 region_rect = Rect2(15.878391, -0.5314245, 32.31662, 10.717337)
+
+[node name="TrainInterior" parent="." unique_id=1404167315 instance=ExtResource("3_5a7ea")]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1545322921]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=275654931]
+material = SubResource("ShaderMaterial_8j60k")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
