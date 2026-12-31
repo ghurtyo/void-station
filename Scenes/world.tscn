@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://ch1tspul18n1y" path="res://Scenes/player.tscn" id="1_a02cp"]
 [ext_resource type="Texture2D" uid="uid://cwarlfmk442c5" path="res://Assets/temp_assets/sprites/platforms.png" id="2_go701"]
-[ext_resource type="PackedScene" uid="uid://y1ndbn4bksg3" path="res://train_interior.tscn" id="3_5a7ea"]
+[ext_resource type="PackedScene" uid="uid://y1ndbn4bksg3" path="res://Scenes/train_interior.tscn" id="3_5a7ea"]
 [ext_resource type="Shader" uid="uid://bqe4o3iqjeom6" path="res://Shaders/ps1_post_process.gdshader" id="4_8j60k"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_a02cp"]
