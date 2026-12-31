@@ -54,14 +54,12 @@ normal_scale = 5.0
 normal_texture = ExtResource("7_6w35r")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_etnsm"]
-transparency = 1
 albedo_color = Color(0.627451, 0.627451, 0.627451, 0.5764706)
 metallic = 1.0
 metallic_texture = ExtResource("6_lbqum")
 roughness_texture = ExtResource("8_706y1")
 normal_enabled = true
 normal_texture = ExtResource("7_6w35r")
-refraction_enabled = true
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6u2e6"]
 albedo_color = Color(0.37225115, 0.37225133, 0.3722512, 1)
@@ -133,10 +131,8 @@ transform = Transform3D(0.3335608, 0, 0, 0, 0.526545, 0, 0, 0, 3.7256722, -0.055
 operation = 2
 size = Vector3(0.21984863, 0.37280273, 0.018554688)
 
-[node name="BackBufferCopy" type="BackBufferCopy" parent="TrainCar1/Car" unique_id=966751361]
-
-[node name="FrontDoorGlass" type="CSGBox3D" parent="TrainCar1/Car/BackBufferCopy" unique_id=1220806229]
-transform = Transform3D(0.3416703, 0, 0, 0, 0.39162973, 0, 0, 0, 3.8162503, -0.057273272, 0.29642433, -1.437267)
+[node name="FrontDoorGlass" type="CSGBox3D" parent="TrainCar1/Car" unique_id=1220806229]
+transform = Transform3D(0.3335608, 0, 0, 0, 0.526545, 0, 0, 0, 3.7256722, -0.055580106, 0.047454536, -1.4004352)
 size = Vector3(0.21984863, 0.37280273, 0.001)
 material = SubResource("StandardMaterial3D_etnsm")
 
@@ -145,10 +141,8 @@ transform = Transform3D(0.3335608, 0, 0, 0, 0.526545, 0, 0, 0, 3.7256722, 0.0511
 operation = 2
 size = Vector3(0.21984863, 0.37280273, 0.018554688)
 
-[node name="BackBufferCopy2" type="BackBufferCopy" parent="TrainCar1/Car" unique_id=754730479]
-
-[node name="FrontDoorGlass2" type="CSGBox3D" parent="TrainCar1/Car/BackBufferCopy2" unique_id=1154927449]
-transform = Transform3D(0.3416703, 0, 0, 0, 0.39162973, 0, 0, 0, 3.8162503, 0.05208207, 0.29642433, -1.437267)
+[node name="FrontDoorGlass2" type="CSGBox3D" parent="TrainCar1/Car" unique_id=1154927449]
+transform = Transform3D(0.3335608, 0, 0, 0, 0.526545, 0, 0, 0, 3.7256722, 0.051179703, 0.047454536, -1.4004352)
 size = Vector3(0.21984863, 0.37280273, 0.001)
 material = SubResource("StandardMaterial3D_etnsm")
 
