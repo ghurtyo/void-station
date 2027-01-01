@@ -1,272 +1,332 @@
 [gd_scene format=3 uid="uid://y1ndbn4bksg3"]
 
-[ext_resource type="Texture2D" uid="uid://chi4ywcu4yw0p" path="res://Assets/Textures/Metal032_1K-PNG/Metal032_1K-PNG_Metalness.png" id="2_iethj"]
-[ext_resource type="Texture2D" uid="uid://cqsfsaqsi25sv" path="res://Assets/Textures/Metal032_1K-PNG/Metal032_1K-PNG_NormalGL.png" id="3_lbqum"]
-[ext_resource type="Texture2D" uid="uid://c6uxc74bmlubx" path="res://Assets/Textures/Metal032_1K-PNG/Metal032_1K-PNG_Roughness.png" id="4_6w35r"]
-[ext_resource type="Texture2D" uid="uid://digertdcuehig" path="res://Assets/Textures/Metal041A_1K-PNG/Metal041A_1K-PNG_Color.png" id="5_iethj"]
-[ext_resource type="Texture2D" uid="uid://d2fjj0h3nn3mq" path="res://Assets/Textures/Metal041A_1K-PNG/Metal041A_1K-PNG_Metalness.png" id="6_lbqum"]
-[ext_resource type="Texture2D" uid="uid://g0ktxg1rqsts" path="res://Assets/Textures/Metal041A_1K-PNG/Metal041A_1K-PNG_NormalGL.png" id="7_6w35r"]
-[ext_resource type="Texture2D" uid="uid://bqlyegdp8uk5q" path="res://Assets/Textures/Metal041A_1K-PNG/Metal041A_1K-PNG_Roughness.png" id="8_706y1"]
+[ext_resource type="Texture2D" uid="uid://chi4ywcu4yw0p" path="res://Assets/Textures/Metal032_1K-PNG/Metal032_1K-PNG_Metalness.png" id="1_0qsw3"]
+[ext_resource type="Texture2D" uid="uid://cqsfsaqsi25sv" path="res://Assets/Textures/Metal032_1K-PNG/Metal032_1K-PNG_NormalGL.png" id="2_56bni"]
+[ext_resource type="Texture2D" uid="uid://c6uxc74bmlubx" path="res://Assets/Textures/Metal032_1K-PNG/Metal032_1K-PNG_Roughness.png" id="3_f1lqb"]
+[ext_resource type="Texture2D" uid="uid://d2fjj0h3nn3mq" path="res://Assets/Textures/Metal041A_1K-PNG/Metal041A_1K-PNG_Metalness.png" id="4_khi81"]
+[ext_resource type="Texture2D" uid="uid://g0ktxg1rqsts" path="res://Assets/Textures/Metal041A_1K-PNG/Metal041A_1K-PNG_NormalGL.png" id="5_faxj7"]
+[ext_resource type="Texture2D" uid="uid://bqlyegdp8uk5q" path="res://Assets/Textures/Metal041A_1K-PNG/Metal041A_1K-PNG_Roughness.png" id="6_0ii25"]
+[ext_resource type="Texture2D" uid="uid://digertdcuehig" path="res://Assets/Textures/Metal041A_1K-PNG/Metal041A_1K-PNG_Color.png" id="7_hfiyl"]
+[ext_resource type="PackedScene" uid="uid://ch1tspul18n1y" path="res://Scenes/player.tscn" id="8_56bni"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6w35r"]
+metallic = 1.0
+metallic_texture = ExtResource("1_0qsw3")
+roughness_texture = ExtResource("3_f1lqb")
+normal_enabled = true
+normal_scale = 15.36
+normal_texture = ExtResource("2_56bni")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pgp7l"]
+metallic = 1.0
+metallic_texture = ExtResource("1_0qsw3")
+roughness_texture = ExtResource("3_f1lqb")
+normal_enabled = true
+normal_scale = 15.0
+normal_texture = ExtResource("2_56bni")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lbqum"]
+metallic = 1.0
+metallic_texture = ExtResource("4_khi81")
+roughness_texture = ExtResource("6_0ii25")
+normal_enabled = true
+normal_scale = 5.0
+normal_texture = ExtResource("5_faxj7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_etnsm"]
+albedo_color = Color(0.627451, 0.627451, 0.627451, 0.5764706)
+metallic = 1.0
+metallic_texture = ExtResource("4_khi81")
+roughness_texture = ExtResource("6_0ii25")
+normal_enabled = true
+normal_texture = ExtResource("5_faxj7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6u2e6"]
+albedo_color = Color(0.37225115, 0.37225133, 0.3722512, 1)
+albedo_texture = ExtResource("7_hfiyl")
+metallic = 1.0
+metallic_texture = ExtResource("4_khi81")
+roughness_texture = ExtResource("6_0ii25")
+normal_enabled = true
+normal_scale = 16.0
+normal_texture = ExtResource("5_faxj7")
+uv1_scale = Vector3(5, 5, 5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_706y1"]
+metallic = 1.0
+metallic_texture = ExtResource("1_0qsw3")
+roughness_texture = ExtResource("3_f1lqb")
+normal_enabled = true
+normal_scale = 15.0
+normal_texture = ExtResource("2_56bni")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_khi81"]
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 1.51
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_f1lqb"]
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 1.51
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_etnsm"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
 ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
 
-[sub_resource type="Sky" id="Sky_0ngb3"]
+[sub_resource type="Sky" id="Sky_56bni"]
 sky_material = SubResource("ProceduralSkyMaterial_etnsm")
 
 [sub_resource type="Environment" id="Environment_re8gs"]
 background_mode = 2
-sky = SubResource("Sky_0ngb3")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6w35r"]
-metallic = 1.0
-metallic_texture = ExtResource("2_iethj")
-roughness_texture = ExtResource("4_6w35r")
-normal_enabled = true
-normal_scale = 15.36
-normal_texture = ExtResource("3_lbqum")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_iethj"]
-cull_mode = 2
-albedo_color = Color(0.59919906, 0.599199, 0.59919894, 1)
-metallic_texture = ExtResource("6_lbqum")
-roughness = 0.0
-roughness_texture = ExtResource("8_706y1")
-normal_enabled = true
-normal_scale = 16.0
-normal_texture = ExtResource("7_6w35r")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pgp7l"]
-metallic = 1.0
-metallic_texture = ExtResource("2_iethj")
-roughness_texture = ExtResource("4_6w35r")
-normal_enabled = true
-normal_scale = 15.0
-normal_texture = ExtResource("3_lbqum")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lbqum"]
-metallic = 1.0
-metallic_texture = ExtResource("6_lbqum")
-roughness_texture = ExtResource("8_706y1")
-normal_enabled = true
-normal_scale = 5.0
-normal_texture = ExtResource("7_6w35r")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_etnsm"]
-albedo_color = Color(0.627451, 0.627451, 0.627451, 0.5764706)
-metallic = 1.0
-metallic_texture = ExtResource("6_lbqum")
-roughness_texture = ExtResource("8_706y1")
-normal_enabled = true
-normal_texture = ExtResource("7_6w35r")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6u2e6"]
-albedo_color = Color(0.37225115, 0.37225133, 0.3722512, 1)
-albedo_texture = ExtResource("5_iethj")
-metallic = 1.0
-metallic_texture = ExtResource("6_lbqum")
-roughness_texture = ExtResource("8_706y1")
-normal_enabled = true
-normal_scale = 16.0
-normal_texture = ExtResource("7_6w35r")
-uv1_scale = Vector3(5, 5, 5)
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_706y1"]
-metallic = 1.0
-metallic_texture = ExtResource("2_iethj")
-roughness_texture = ExtResource("4_6w35r")
-normal_enabled = true
-normal_scale = 15.0
-normal_texture = ExtResource("3_lbqum")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ylkr0"]
-shading_mode = 0
+sky = SubResource("Sky_56bni")
+glow_enabled = true
+glow_intensity = 0.81
 
 [node name="TrainInterior" type="Node3D" unique_id=1404167315]
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=301042066]
-environment = SubResource("Environment_re8gs")
-
-[node name="TrainCar1" type="CSGCombiner3D" parent="." unique_id=1326985816]
+[node name="MainCar" type="CSGCombiner3D" parent="." unique_id=1326985816]
 use_collision = true
 
-[node name="Car" type="CSGBox3D" parent="TrainCar1" unique_id=921635303]
+[node name="Car" type="CSGBox3D" parent="MainCar" unique_id=921635303]
 transform = Transform3D(1.0243119, 0, 0, 0, 0.74377257, 0, 0, 0, 1.0243119, -0.00034190714, 0.26112893, -0.0027844906)
 size = Vector3(1, 0.8621826, 2.8283691)
 material = SubResource("StandardMaterial3D_6w35r")
 
-[node name="CarHollow" type="CSGBox3D" parent="TrainCar1/Car" unique_id=380916254]
+[node name="CarHollow" type="CSGBox3D" parent="MainCar/Car" unique_id=380916254]
 transform = Transform3D(0.97626513, 0, 0, 0, 0.976265, 0, 0, 0, 0.97626513, 0, 0, 0)
 operation = 2
 size = Vector3(1, 0.8621826, 2.8283691)
 
-[node name="BackDoorHollow" type="CSGBox3D" parent="TrainCar1/Car" unique_id=1814653434]
-transform = Transform3D(1, 0, 0, 0, 0.9999999, 0, 0, 0, 1, 0.0009481396, -0.1332112, 1.4610124)
-operation = 2
-size = Vector3(0.25195313, 0.6015625, 0.16290283)
-
-[node name="BackDoor" type="CSGBox3D" parent="TrainCar1/Car" unique_id=400635877]
-transform = Transform3D(-0.9999395, 0, 0.010997638, 0, 0.9999999, 0, -0.010997638, 0, -0.9999395, 0.00029064802, -0.1440527, 1.4030651)
-size = Vector3(0.2626953, 0.62890625, 0.0037841797)
-material = SubResource("StandardMaterial3D_iethj")
-
-[node name="FrontWall" type="CSGBox3D" parent="TrainCar1/Car" unique_id=174427541]
+[node name="FrontWall" type="CSGBox3D" parent="MainCar/Car" unique_id=174427541]
 transform = Transform3D(1, 0, 0, 0, 0.9999999, 0, 0, 0, 1, 0, 0, -1.3810421)
 size = Vector3(1, 1, 0.001)
 material = SubResource("StandardMaterial3D_pgp7l")
 
-[node name="FrontDoorHollow" type="CSGBox3D" parent="TrainCar1/Car" unique_id=708489886]
+[node name="FrontDoorHollow" type="CSGBox3D" parent="MainCar/Car" unique_id=708489886]
 transform = Transform3D(1, 0, 0, 0, 1.0992314, 0, 0, 0, 1, 0.0009481396, -0.07461241, -1.4605398)
 operation = 2
 size = Vector3(0.25195313, 0.6015625, 0.16290283)
 
-[node name="FrontDoor" type="CSGBox3D" parent="TrainCar1/Car" unique_id=334175398]
+[node name="FrontDoor" type="CSGBox3D" parent="MainCar/Car" unique_id=334175398]
 transform = Transform3D(1, 0, 0, 0, 1.0992314, 0, 0, 0, 1, 0, -0.08652979, -1.4005214)
 size = Vector3(0.2626953, 0.62890625, 0.012707031)
 material = SubResource("StandardMaterial3D_lbqum")
 
-[node name="FrontDoorGlassHollow" type="CSGBox3D" parent="TrainCar1/Car" unique_id=1766613069]
-transform = Transform3D(0.3335608, 0, 0, 0, 0.526545, 0, 0, 0, 3.7256722, -0.055580106, 0.047454536, -1.3822931)
+[node name="FrontDoorGlassHollow" type="CSGBox3D" parent="MainCar/Car/FrontDoor" unique_id=1766613069]
+transform = Transform3D(0.3335608, 0, 0, 0, 0.47901195, 0, 0, 0, 3.7256722, -0.055580106, 0.12188913, 0.018228292)
 operation = 2
 size = Vector3(0.21984863, 0.37280273, 0.018554688)
 
-[node name="FrontDoorGlass" type="CSGBox3D" parent="TrainCar1/Car" unique_id=1220806229]
-transform = Transform3D(0.3335608, 0, 0, 0, 0.526545, 0, 0, 0, 3.7256722, -0.055580106, 0.047454536, -1.4004352)
+[node name="FrontDoorGlass" type="CSGBox3D" parent="MainCar/Car/FrontDoor" unique_id=1220806229]
+transform = Transform3D(0.3335608, 0, 0, 0, 0.47901195, 0, 0, 0, 3.7256722, -0.055580106, 0.12188913, 8.6188316e-05)
 size = Vector3(0.21984863, 0.37280273, 0.001)
 material = SubResource("StandardMaterial3D_etnsm")
 
-[node name="FrontDoorGlassHollow2" type="CSGBox3D" parent="TrainCar1/Car" unique_id=1520059786]
-transform = Transform3D(0.3335608, 0, 0, 0, 0.526545, 0, 0, 0, 3.7256722, 0.0511797, 0.047454536, -1.3822931)
+[node name="FrontDoorGlassHollow2" type="CSGBox3D" parent="MainCar/Car/FrontDoor" unique_id=1520059786]
+transform = Transform3D(0.3335608, 0, 0, 0, 0.47901195, 0, 0, 0, 3.7256722, 0.051179703, 0.12188913, 0.018228292)
 operation = 2
 size = Vector3(0.21984863, 0.37280273, 0.018554688)
 
-[node name="FrontDoorGlass2" type="CSGBox3D" parent="TrainCar1/Car" unique_id=1154927449]
-transform = Transform3D(0.3335608, 0, 0, 0, 0.526545, 0, 0, 0, 3.7256722, 0.051179703, 0.047454536, -1.4004352)
+[node name="FrontDoorGlass2" type="CSGBox3D" parent="MainCar/Car/FrontDoor" unique_id=1154927449]
+transform = Transform3D(0.3335608, 0, 0, 0, 0.47901195, 0, 0, 0, 3.7256722, 0.051179707, 0.12188913, 8.6188316e-05)
 size = Vector3(0.21984863, 0.37280273, 0.001)
 material = SubResource("StandardMaterial3D_etnsm")
 
-[node name="GlassHollow" type="CSGBox3D" parent="TrainCar1/Car" unique_id=971012516]
+[node name="BackDoorHollow" type="CSGBox3D" parent="MainCar/Car" unique_id=1814653434]
+transform = Transform3D(1, 0, 0, 0, 0.9999999, 0, 0, 0, 1, 0.0009481396, -0.07836023, 1.4610124)
+operation = 2
+size = Vector3(0.25195313, 0.65527344, 0.16290283)
+
+[node name="BackDoor" type="CSGBox3D" parent="MainCar/Car" unique_id=526516575]
+transform = Transform3D(1, 0, 0, 0, 1.0992314, 0, 0, 0, 1, 0, -0.08652979, 1.3933921)
+size = Vector3(0.2626953, 0.62890625, 0.012707031)
+material = SubResource("StandardMaterial3D_lbqum")
+
+[node name="BackDoorGlassHollow" type="CSGBox3D" parent="MainCar/Car/BackDoor" unique_id=768879036]
+transform = Transform3D(0.3335608, 0, 0, 0, 0.47901195, 0, 0, 0, 3.7256722, -0.055580106, 0.12188913, 0.018228292)
+operation = 2
+size = Vector3(0.21984863, 0.37280273, 0.018554688)
+
+[node name="BackDoorGlass" type="CSGBox3D" parent="MainCar/Car/BackDoor" unique_id=1486067549]
+transform = Transform3D(0.3335608, 0, 0, 0, 0.47901195, 0, 0, 0, 3.7256722, -0.055580106, 0.12188913, 8.6188316e-05)
+size = Vector3(0.21984863, 0.37280273, 0.001)
+material = SubResource("StandardMaterial3D_etnsm")
+
+[node name="BackDoorGlassHollow2" type="CSGBox3D" parent="MainCar/Car/BackDoor" unique_id=1201023631]
+transform = Transform3D(0.3335608, 0, 0, 0, 0.47901195, 0, 0, 0, 3.7256722, 0.051179703, 0.12188913, 0.018228292)
+operation = 2
+size = Vector3(0.21984863, 0.37280273, 0.018554688)
+
+[node name="BackDoorGlass2" type="CSGBox3D" parent="MainCar/Car/BackDoor" unique_id=319601579]
+transform = Transform3D(0.3335608, 0, 0, 0, 0.47901195, 0, 0, 0, 3.7256722, 0.051179707, 0.12188913, 8.6188316e-05)
+size = Vector3(0.21984863, 0.37280273, 0.001)
+material = SubResource("StandardMaterial3D_etnsm")
+
+[node name="GlassHollow" type="CSGBox3D" parent="MainCar/Car" unique_id=971012516]
 transform = Transform3D(0.6925449, 0, 0, 0, 0.7724214, 0, 0, 0, 3.7256722, -0.32103118, -0.03760311, -1.3822938)
 operation = 2
 size = Vector3(0.21984863, 0.37280273, 0.018554688)
 
-[node name="Glass" type="CSGBox3D" parent="TrainCar1/Car" unique_id=503275931]
+[node name="Glass" type="CSGBox3D" parent="MainCar/Car" unique_id=503275931]
 transform = Transform3D(0.6925449, 0, 0, 0, 0.7724214, 0, 0, 0, 3.7256722, -0.32103118, -0.03760311, -1.3899257)
 size = Vector3(0.21984863, 0.37280273, 0.001)
 material = SubResource("StandardMaterial3D_etnsm")
 
-[node name="GlassHollow2" type="CSGBox3D" parent="TrainCar1/Car" unique_id=278069095]
+[node name="GlassHollow2" type="CSGBox3D" parent="MainCar/Car" unique_id=278069095]
 transform = Transform3D(0.6925449, 0, 0, 0, 0.7724214, 0, 0, 0, 3.7256722, 0.31917104, -0.03760311, -1.3822935)
 operation = 2
 size = Vector3(0.21984863, 0.37280273, 0.018554688)
 
-[node name="Glass2" type="CSGBox3D" parent="TrainCar1/Car" unique_id=162049662]
+[node name="Glass2" type="CSGBox3D" parent="MainCar/Car" unique_id=162049662]
 transform = Transform3D(0.6925449, 0, 0, 0, 0.7724214, 0, 0, 0, 3.7256722, 0.31917104, -0.03760311, -1.3899257)
 size = Vector3(0.21984863, 0.37280273, 0.001)
 material = SubResource("StandardMaterial3D_etnsm")
 
-[node name="GlassHollow3" type="CSGBox3D" parent="TrainCar1/Car" unique_id=1734997521]
+[node name="GlassHollow3" type="CSGBox3D" parent="MainCar/Car" unique_id=1734997521]
 transform = Transform3D(0.6925449, 0, 0, 0, 0.7724214, 0, 0, 0, 3.7256722, -0.32103118, -0.03760311, 1.4008636)
 operation = 2
 size = Vector3(0.21984863, 0.37280273, 0.018554688)
 
-[node name="Glass3" type="CSGBox3D" parent="TrainCar1/Car" unique_id=665791486]
+[node name="Glass3" type="CSGBox3D" parent="MainCar/Car" unique_id=665791486]
 transform = Transform3D(0.6925449, 0, 0, 0, 0.7724214, 0, 0, 0, 3.7256722, -0.32103118, -0.03760311, 1.3932313)
 size = Vector3(0.21984863, 0.37280273, 0.001)
 material = SubResource("StandardMaterial3D_etnsm")
 
-[node name="GlassHollow4" type="CSGBox3D" parent="TrainCar1/Car" unique_id=400518688]
+[node name="GlassHollow4" type="CSGBox3D" parent="MainCar/Car" unique_id=400518688]
 transform = Transform3D(0.6925449, 0, 0, 0, 0.7724214, 0, 0, 0, 3.7256722, 0.31917104, -0.03760311, 1.4012216)
 operation = 2
 size = Vector3(0.21984863, 0.37280273, 0.018554688)
 
-[node name="Glass4" type="CSGBox3D" parent="TrainCar1/Car" unique_id=633538231]
+[node name="Glass4" type="CSGBox3D" parent="MainCar/Car" unique_id=633538231]
 transform = Transform3D(0.6925449, 0, 0, 0, 0.7724214, 0, 0, 0, 3.7256722, 0.31917104, -0.03760311, 1.3935891)
 size = Vector3(0.21984863, 0.37280273, 0.001)
 material = SubResource("StandardMaterial3D_etnsm")
 
-[node name="Floor" type="CSGBox3D" parent="TrainCar1/Car" unique_id=285424599]
+[node name="Floor" type="CSGBox3D" parent="MainCar/Car" unique_id=285424599]
 transform = Transform3D(1, 0, 0, 0, 0.9999999, 0, 0, 0, 1, 0, -0.40497473, 0)
 size = Vector3(1, 0.001, 2.8337402)
 material = SubResource("StandardMaterial3D_6u2e6")
 
-[node name="LeftWall" type="CSGBox3D" parent="TrainCar1/Car" unique_id=1117371412]
+[node name="LeftWall" type="CSGBox3D" parent="MainCar/Car" unique_id=1117371412]
 transform = Transform3D(1, 0, 0, 0, 0.9999999, 0, 0, 0, 1, -0.47607124, 0.0052889287, -0.0092066955)
 size = Vector3(0.001, 1, 2.765625)
 material = SubResource("StandardMaterial3D_706y1")
 
-[node name="RightWall" type="CSGBox3D" parent="TrainCar1/Car" unique_id=126765274]
+[node name="LeftDoorHollow" type="CSGBox3D" parent="MainCar/Car" unique_id=71727170]
+transform = Transform3D(-0.013729388, 0, 1.0028516, 0, 0.9248353, 0, -1.2689154, 0, -0.010850636, -0.550788, -0.065386325, 0.027984109)
+operation = 2
+size = Vector3(0.25195313, 0.6015625, 0.16290283)
+
+[node name="LeftDoor" type="CSGBox3D" parent="MainCar/Car" unique_id=1786806667]
+transform = Transform3D(-0.013729388, 0, 1.0028516, 0, 0.9248353, 0, -1.2689154, 0, -0.010850636, -0.5004578, -0.07541299, 0.028363254)
+size = Vector3(0.2626953, 0.62890625, 0.012707031)
+material = SubResource("StandardMaterial3D_lbqum")
+
+[node name="FrontDoorGlassHollow" type="CSGBox3D" parent="MainCar/Car/LeftDoor" unique_id=1369393211]
+transform = Transform3D(0.3181558, 0, 0, 0, 0.56933904, 0, 9.313226e-10, 0, 3.7233171, -0.052600004, 0.13788384, 0.018054932)
+operation = 2
+size = Vector3(0.21984863, 0.37280273, 0.018554688)
+
+[node name="FrontDoorGlass" type="CSGBox3D" parent="MainCar/Car/LeftDoor" unique_id=1431380968]
+transform = Transform3D(0.3181558, 0, 0, 0, 0.56933904, 0, 9.313226e-10, 0, 3.7233171, -0.052632548, 0.13788384, -3.501773e-05)
+size = Vector3(0.21984863, 0.37280273, 0.001)
+material = SubResource("StandardMaterial3D_etnsm")
+
+[node name="FrontDoorGlassHollow2" type="CSGBox3D" parent="MainCar/Car/LeftDoor" unique_id=318982168]
+transform = Transform3D(0.3181558, 0, 0, 0, 0.56933904, 0, 9.313226e-10, 0, 3.7233171, 0.049228225, 0.13788384, 0.018297195)
+operation = 2
+size = Vector3(0.21984863, 0.37280273, 0.018554688)
+
+[node name="FrontDoorGlass2" type="CSGBox3D" parent="MainCar/Car/LeftDoor" unique_id=718050113]
+transform = Transform3D(0.3181558, 0, 0, 0, 0.56933904, 0, 9.313226e-10, 0, 3.7233171, 0.04919569, 0.13788384, 0.00020724535)
+size = Vector3(0.21984863, 0.37280273, 0.001)
+material = SubResource("StandardMaterial3D_etnsm")
+
+[node name="RightWall" type="CSGBox3D" parent="MainCar/Car" unique_id=126765274]
 transform = Transform3D(1, 0, 0, 0, 0.9999999, 0, 0, 0, 1, 0.47745314, 0, 0)
 size = Vector3(0.001, 1, 2.7441406)
 material = SubResource("StandardMaterial3D_706y1")
 
-[node name="LightsRight" type="CSGCombiner3D" parent="." unique_id=1570732223]
+[node name="LightsRight" type="CSGCombiner3D" parent="MainCar/Car" unique_id=1570732223]
+transform = Transform3D(0.97626513, 0, 0, 0, 1.344497, 0, 0, 0, 0.97626513, 0.00033379204, -0.35108706, 0.0027184011)
+gi_lightmap_texel_scale = 0.01
 
-[node name="Light" type="CSGBox3D" parent="LightsRight" unique_id=1141961219]
+[node name="Light" type="CSGBox3D" parent="MainCar/Car/LightsRight" unique_id=1141961219]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.32640243, 0.58682275, 1.1126735)
 size = Vector3(0.07128906, 0.033703126, 0.26171875)
-material = SubResource("StandardMaterial3D_ylkr0")
+material = SubResource("StandardMaterial3D_khi81")
 
-[node name="Light2" type="CSGBox3D" parent="LightsRight" unique_id=1568729593]
+[node name="Light2" type="CSGBox3D" parent="MainCar/Car/LightsRight" unique_id=1568729593]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.32640243, 0.58682275, 0.7859827)
 size = Vector3(0.07128906, 0.033703126, 0.26171875)
-material = SubResource("StandardMaterial3D_ylkr0")
+material = SubResource("StandardMaterial3D_khi81")
 
-[node name="Light3" type="CSGBox3D" parent="LightsRight" unique_id=754570009]
+[node name="Light3" type="CSGBox3D" parent="MainCar/Car/LightsRight" unique_id=754570009]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.32640243, 0.58682275, 0.43842906)
 size = Vector3(0.07128906, 0.033703126, 0.26171875)
-material = SubResource("StandardMaterial3D_ylkr0")
+material = SubResource("StandardMaterial3D_khi81")
 
-[node name="Light4" type="CSGBox3D" parent="LightsRight" unique_id=1503203027]
+[node name="Light4" type="CSGBox3D" parent="MainCar/Car/LightsRight" unique_id=1503203027]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.32640243, 0.58682275, 0.06269431)
 size = Vector3(0.07128906, 0.033703126, 0.26171875)
-material = SubResource("StandardMaterial3D_ylkr0")
+material = SubResource("StandardMaterial3D_khi81")
 
-[node name="Light5" type="CSGBox3D" parent="LightsRight" unique_id=349902851]
+[node name="Light5" type="CSGBox3D" parent="MainCar/Car/LightsRight" unique_id=349902851]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.32640243, 0.58682275, -0.34581995)
 size = Vector3(0.07128906, 0.033703126, 0.26171875)
-material = SubResource("StandardMaterial3D_ylkr0")
+material = SubResource("StandardMaterial3D_khi81")
 
-[node name="Light6" type="CSGBox3D" parent="LightsRight" unique_id=1631958651]
+[node name="Light6" type="CSGBox3D" parent="MainCar/Car/LightsRight" unique_id=1631958651]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.32640243, 0.58682275, -0.7685133)
 size = Vector3(0.07128906, 0.033703126, 0.26171875)
-material = SubResource("StandardMaterial3D_ylkr0")
+material = SubResource("StandardMaterial3D_khi81")
 
-[node name="LightsLeft" type="CSGCombiner3D" parent="." unique_id=1649683727]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6224923, 0, 0)
+[node name="LightsLeft" type="CSGCombiner3D" parent="MainCar/Car" unique_id=1649683727]
+transform = Transform3D(0.97626513, 0, 0, 0, 1.344497, 0, 0, 0, 0.97626513, -0.6073837, -0.35108706, 0.0027184011)
 
-[node name="Light" type="CSGBox3D" parent="LightsLeft" unique_id=689114570]
+[node name="Light" type="CSGBox3D" parent="MainCar/Car/LightsLeft" unique_id=689114570]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.32640243, 0.58682275, 1.1126735)
 size = Vector3(0.07128906, 0.033703126, 0.26171875)
-material = SubResource("StandardMaterial3D_ylkr0")
+material = SubResource("StandardMaterial3D_f1lqb")
 
-[node name="Light2" type="CSGBox3D" parent="LightsLeft" unique_id=1827899695]
+[node name="Light2" type="CSGBox3D" parent="MainCar/Car/LightsLeft" unique_id=1827899695]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.32640243, 0.58682275, 0.7859827)
 size = Vector3(0.07128906, 0.033703126, 0.26171875)
-material = SubResource("StandardMaterial3D_ylkr0")
+material = SubResource("StandardMaterial3D_f1lqb")
 
-[node name="Light3" type="CSGBox3D" parent="LightsLeft" unique_id=5955084]
+[node name="Light3" type="CSGBox3D" parent="MainCar/Car/LightsLeft" unique_id=5955084]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.32640243, 0.58682275, 0.43842906)
 size = Vector3(0.07128906, 0.033703126, 0.26171875)
-material = SubResource("StandardMaterial3D_ylkr0")
+material = SubResource("StandardMaterial3D_f1lqb")
 
-[node name="Light4" type="CSGBox3D" parent="LightsLeft" unique_id=1955521131]
+[node name="Light4" type="CSGBox3D" parent="MainCar/Car/LightsLeft" unique_id=1955521131]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.32640243, 0.58682275, 0.06269431)
 size = Vector3(0.07128906, 0.033703126, 0.26171875)
-material = SubResource("StandardMaterial3D_ylkr0")
+material = SubResource("StandardMaterial3D_f1lqb")
 
-[node name="Light5" type="CSGBox3D" parent="LightsLeft" unique_id=1126269820]
+[node name="Light5" type="CSGBox3D" parent="MainCar/Car/LightsLeft" unique_id=1126269820]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.32640243, 0.58682275, -0.34581995)
 size = Vector3(0.07128906, 0.033703126, 0.26171875)
-material = SubResource("StandardMaterial3D_ylkr0")
+material = SubResource("StandardMaterial3D_f1lqb")
 
-[node name="Light6" type="CSGBox3D" parent="LightsLeft" unique_id=1015495875]
+[node name="Light6" type="CSGBox3D" parent="MainCar/Car/LightsLeft" unique_id=1015495875]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.32640243, 0.58682275, -0.7685133)
 size = Vector3(0.07128906, 0.033703126, 0.26171875)
-material = SubResource("StandardMaterial3D_ylkr0")
+material = SubResource("StandardMaterial3D_f1lqb")
 
-[node name="DirectionalLight3D2" type="DirectionalLight3D" parent="." unique_id=369843578]
-transform = Transform3D(-0.9533198, 0.30158937, 0.015006688, -0.0039152508, -0.06203861, 0.99806607, 0.3019371, 0.9514174, 0.06032342, 0, 0.5418869, 0)
-visible = false
-light_energy = 5.148
+[node name="Seat1" type="CSGPolygon3D" parent="MainCar/Car" unique_id=37996509]
+transform = Transform3D(1, 0, 0, 0, 0.9999999, 0, 0, 0, 0.7129127, -0.46012342, -0.3675693, -0.25451377)
+polygon = PackedVector2Array(0.025504798, 0.025378628, 0.00752756, 0.31251478, 0.03560999, 0.31464332, 0.050990105, 0.27673322, 0.06319299, 0.076507546, 0.17398995, 0.083571985, 0.18439281, 0.044831514, 0.1809794, 0.020803865)
+
+[node name="Seat2" type="CSGPolygon3D" parent="MainCar/Car" unique_id=2076751166]
+transform = Transform3D(1, 0, 0, 0, 0.9999999, 0, 0, 0, 0.7129127, -0.46012342, -0.3675693, 1.0380131)
+polygon = PackedVector2Array(0.025504798, 0.025378628, 0.00752756, 0.31251478, 0.03560999, 0.31464332, 0.050990105, 0.27673322, 0.06319299, 0.076507546, 0.17398995, 0.083571985, 0.18439281, 0.044831514, 0.1809794, 0.020803865)
+
+[node name="Player" parent="." unique_id=1795659082 instance=ExtResource("8_56bni")]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=689242295]
+environment = SubResource("Environment_re8gs")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1383511087]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.8726364, 0)
